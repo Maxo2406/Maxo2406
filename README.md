@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Max! 🚀
 
-<!--
-**Maxo2406/Maxo2406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a builder who thrives at the intersection of **Software Engineering**, **Data Architectures**, and **AI**. While my foundation is in **Mechatronics**, my passion lies in crafting elegant, scalable code that solves complex problems.
 
-Here are some ideas to get you started:
+### 💡 My Approach
+- **Engineering Mindset:** I apply systems thinking to software development. I don't just write scripts; I build robust and modular systems.
+- **Curiosity Driven:** I am a lifelong learner. I spend my "free" time deconstructing new AI frameworks, refining data pipelines, and coding for the pure joy of seeing things work.
+- **AI Advocate:** As a professor, I don't just use AI—I experiment with it to create smarter automation and innovative educational workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+| Category | Skills |
+| :--- | :--- |
+| **Languages** | Python, SQL, JavaScript, C++ |
+| **Backend** | Django, FastAPI, REST Framework |
+| **AI & Data** | Gemini API, Google AI Studio, Data Modeling |
+| **Engineering** | Linux, Docker, CNC Logic |
+
+---
+*“I code because I love the art of making things work.”*
