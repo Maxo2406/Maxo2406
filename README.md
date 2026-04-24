@@ -5,7 +5,7 @@ I’m a builder who thrives at the intersection of **Software Engineering**, **D
 ### 💡 My Approach
 - **Engineering Mindset:** I apply systems thinking to software development. I don't just write scripts; I build robust and modular systems.
 - **Curiosity Driven:** I am a lifelong learner. I spend my "free" time deconstructing new AI frameworks, refining data pipelines, and coding for the pure joy of seeing things work.
-- **AI Advocate:** As a professor, I don't just use AI—I experiment with it to create smarter automation and innovative educational workflows.
+- **AI Advocate:** As a professor, I experiment with it to create smarter automation and innovative educational workflows.
 
 ### 🛠 Tech Stack
 | Category | Skills |
