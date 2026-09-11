@@ -10,7 +10,7 @@ I’m a builder who thrives at the intersection of **Software Engineering**, **D
 ### 🛠 Tech Stack
 | Category | Skills |
 | :--- | :--- |
-| **Languages** | Python, SQL, JavaScript, C++ |
+| **Languages** | Python, SQL |
 | **Backend** | Django, FastAPI, REST Framework |
 | **AI & Data** | Gemini API, Google AI Studio, Data Modeling |
 | **Engineering** | Linux, Docker, CNC Logic |
